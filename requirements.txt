@@ -1,0 +1,23 @@
+# Dépendances du projet — Sujet 15 : plaques d'immatriculation marocaines
+# Installation : pip install -r requirements.txt
+
+# Traitement d'image et calcul
+opencv-python>=4.8
+numpy>=1.26
+
+# OCR (moteur recommandé : lit l'arabe)
+easyocr>=1.7
+
+# OCR alternatif / comparaison (extension du projet)
+# Nécessite aussi le binaire système « tesseract » et les données « ara » :
+#   Linux : sudo apt install tesseract-ocr tesseract-ocr-ara
+pytesseract>=0.3.10
+
+# Détecteur pré-entraîné optionnel (interface dans src/detection.py)
+# ultralytics>=8.0
+
+# Tests
+pytest>=8.0
+
+# Génération des plaques synthétiques de test (optionnel)
+Pillow>=10.0

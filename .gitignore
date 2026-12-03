@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Données et images locales (ne JAMAIS versionner de vraies plaques)
+data/photos/
+data/dataset/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+!web/*.png
+
+# Modèles et poids entraînés
+*.pt
+*.onnx
+*.pth
+
+# Sorties locales
+debug/
+resultats/
+*.csv
+!data/exemple_verite_terrain.csv
+
+# Système / éditeurs
+.DS_Store
+.idea/
+.vscode/

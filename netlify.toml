@@ -1,0 +1,5 @@
+# Hébergement Netlify de la démo vitrine statique (dossier web/).
+# Le code Python (reconnaissance) tourne en local : il n'est pas
+# déployé sur Netlify, ce fichier ne concerne que le site statique.
+[build]
+  publish = "web"
